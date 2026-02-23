@@ -1,0 +1,23 @@
+# Environment
+.env
+firewall_env/
+
+# Large CSV files (too big for GitHub's 100MB limit)
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Kaggle/HuggingFace cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
